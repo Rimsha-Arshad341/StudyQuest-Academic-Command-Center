@@ -3,8 +3,11 @@ StudyQuest is a Java-based Academic Command Center that helps students manage ta
 ## Group Members
 
 25BSCS023 RIMSHA ARSHAD
+
 25BSCS048 KHATIJA SHAIQUE
+
 25BSCS053 RAO ALI SHAN
+
 25BSCS055 MOMIN AHMED SHEIKH
 
 **Instructor:** Sir Mohid Hassan  
